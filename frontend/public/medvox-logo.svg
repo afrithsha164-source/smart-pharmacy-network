@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" role="img" aria-labelledby="title desc">
+  <title id="title">MedVox logo</title>
+  <desc id="desc">A medical M mark with capsule and medical cross</desc>
+  <rect width="420" height="420" rx="94" fill="#ffffff"/>
+  <path d="M64 184c0-32 26-58 58-58h14c16 0 31 6 43 17l72 69 68-69c12-12 28-18 45-18 32 0 58 26 58 58v112c0 32-26 58-58 58s-58-26-58-58v-65l-55 55c-11 11-29 11-40 0l-91-91v101c0 32-26 58-58 58s-58-26-58-58V184z" fill="#163f85"/>
+  <path d="M89 72c46-7 94 13 128 48l92 94-58 58-91-92c-19-19-43-29-69-29-36 0-64 29-64 65 0 31 22 57 52 63-50 19-105 1-105-53 0-46 41-77 115-154z" fill="#18b887" opacity=".98"/>
+  <path d="M181 155h34v28h28v34h-28v28h-34v-28h-28v-34h28z" fill="#ffffff"/>
+  <g transform="translate(300 210) rotate(-42)">
+    <rect x="-24" y="-58" width="48" height="116" rx="24" fill="#18b887"/>
+    <rect x="-18" y="-52" width="36" height="104" rx="18" fill="#ffffff"/>
+    <path d="M-18-7h36v29c0 11-8 19-18 19s-18-8-18-19z" fill="#18b887"/>
+  </g>
+  <text x="210" y="393" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="78" font-weight="800" letter-spacing="-4">
+    <tspan fill="#163f85">Med</tspan><tspan fill="#18b887">Vox</tspan>
+  </text>
+</svg>

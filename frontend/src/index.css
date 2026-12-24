@@ -1,0 +1,195 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --medvox-navy: #0b2d5b;
+    --medvox-green: #10b981;
+    --medvox-bg: #f4f7fa;
+    --medvox-white: #ffffff;
+    --medvox-text: #14243b;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "DM Sans", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--medvox-bg);
+    color: var(--medvox-text);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Sora", "Plus Jakarta Sans", system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  code,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+@layer components {
+  .medvox-card {
+    @apply rounded-2xl border border-slate-200/80 bg-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-emerald-400/70 hover:shadow-md;
+  }
+
+  .medvox-navy-banner {
+    background-color: #0b2d5b;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .medvox-text-gradient {
+    color: #10b981;
+  }
+
+  .medvox-hero-grid {
+    background-color: #ffffff;
+  }
+}
+
+.medvox-pharmacy-pin {
+  border: 0;
+  background: transparent;
+}
+
+.medvox-pharmacy-pin span {
+  display: flex;
+  width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 2px 6px rgb(11 45 91 / 25%);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.medvox-pharmacy-pin.is-live span {
+  background: #0b2d5b;
+}
+
+.medvox-pharmacy-pin.is-google span {
+  background: #4f46e5;
+}
+
+.medvox-pharmacy-pin.is-selected span {
+  background: #14243b;
+  transform: scale(1.12);
+  box-shadow: 0 0 0 4px rgb(16 185 129 / 35%), 0 4px 10px rgb(11 45 91 / 30%);
+}
+
+.medvox-ring-label {
+  border: 0;
+  background: transparent;
+}
+
+.medvox-ring-label span {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 9999px;
+  background: rgb(255 255 255 / 92%);
+  border: 1px solid rgb(16 185 129 / 45%);
+  color: #0b2d5b;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 10%);
+}
+
+.medvox-radar-sweep {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 400;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.medvox-radar-sweep::before {
+  content: "";
+  width: 120%;
+  height: 120%;
+  border-radius: 9999px;
+  will-change: transform;
+  background: conic-gradient(
+    from 0deg,
+    rgb(16 185 129 / 18%) 0deg,
+    rgb(16 185 129 / 4%) 36deg,
+    transparent 65deg,
+    transparent 360deg
+  );
+  animation: medvox-radar-spin 5s linear infinite;
+}
+
+@keyframes medvox-radar-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.medvox-user-pulse {
+  border: 0;
+  background: transparent;
+}
+
+.medvox-user-pulse-dot {
+  position: relative;
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #0b2d5b;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 6px rgb(11 45 91 / 35%);
+}
+
+.medvox-user-pulse-dot::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 9999px;
+  border: 2px solid #10b981;
+  animation: medvox-pulse 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes medvox-pulse {
+  0% {
+    transform: scale(0.75);
+    opacity: 0.9;
+  }
+  75%,
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f7fa;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
